@@ -1,0 +1,11 @@
+  One Learning From Each Module
+
+ Search Solution Basics
+I learned how Salesforce search helps users quickly find records and improve productivity.
+
+ Agentforce 360 Platform Events Basics
+I learned that platform events help systems communicate automatically using event-driven architecture.
+
+Command-Line Interface
+I learned that developers use CLI tools to work faster and manage projects efficiently.
+ 

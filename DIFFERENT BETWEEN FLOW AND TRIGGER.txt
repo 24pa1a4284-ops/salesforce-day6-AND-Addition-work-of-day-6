@@ -1,0 +1,25 @@
+    
+
+3) different between flow and trigger
+A)
+--FLOW
+Flow is a declarative automation tool in Salesforce.
+ It does not require coding and is mainly used for simple business automation 
+like sending emails, updating fields, and approval processes.
+--APEX TRIGGER
+Apex Trigger is a code-based automation tool. It is used when business 
+logic becomes complex and requires advanced processing, calculations, integrations,
+ or handling large amounts of data.
+
+Flow is easier and faster to build, while Apex Trigger provides more flexibility and control for developers.
+
+Use Flow for:
+- Simple email notifications
+- Updating records
+- Approval processes
+
+Use Apex Trigger for:
+- Complex business logic
+- External API integrations
+- Advanced validations
+- Large data processing

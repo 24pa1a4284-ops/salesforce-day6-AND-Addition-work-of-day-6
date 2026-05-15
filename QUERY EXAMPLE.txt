@@ -1,0 +1,19 @@
+  
+
+
+  6)QUERY EXAMPLE
+  A)
+    - Find all students enrolled in Course A.
+
+    - Find all courses handled by Faculty John.
+
+    - Find students whose attendance is below 75%.
+
+    - Find students who have not paid their fees.
+
+    - Find all available courses with empty seats.
+
+    - Find faculty members teaching more than three courses.
+
+    - Find students registered during this month.
+

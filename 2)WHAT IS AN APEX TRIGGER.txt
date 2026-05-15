@@ -1,0 +1,12 @@
+   2)WHAT IS AN APEX TRIGGER
+   A)An Apex Trigger is a piece of code that runs automatically
+    when records are inserted, updated, deleted, or restored in Salesforce.
+
+    Triggers help automate business processes based on data changes.
+
+    Examples:
+     - Send notification after student registration
+      - Create follow-up task after opportunity is closed
+      - Update related records automatically
+
+      Triggers can run before or after database events.

@@ -1,0 +1,14 @@
+    
+
+
+  5) TRIGGER USECASE
+  A)
+   1. After a student registers for a course, automatically send a welcome email to the student.
+
+   2. After course seats become full, automatically notify the faculty that registration is closed.
+
+   3. After student attendance drops below 75%, automatically send a warning notification.
+
+   4. After fee payment is completed, automatically generate a payment confirmation record.
+
+   5. After examination results are published, automatically notify students about their results.

@@ -1,0 +1,20 @@
+  
+
+ 4)DIFFERET BETWEEN BEFORE TRIGGER AND AFTER TRIGGER
+ A)Before Trigger runs before data is saved into the database.
+ It is mainly used for validations, updating field values, and checking conditions before saving records.
+
+  Examples:
+  - Automatically updating a field before saving
+  - Validating student registration data
+  - Checking attendance percentage before insert
+
+   After Trigger runs after data is saved in the database. It is used when actions depend on the saved record.
+
+   Examples:
+    - Sending notification after registration
+    - Creating follow-up tasks
+    - Updating related records after insert
+
+    Before Trigger is faster because it works before database save, 
+    while After Trigger is useful for actions that need record IDs or saved data.

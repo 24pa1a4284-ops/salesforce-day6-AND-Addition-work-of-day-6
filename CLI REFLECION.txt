@@ -1,0 +1,7 @@
+  
+
+
+
+2)CLI REFLECTION
+A)Developers prefer command-line tools because they help complete tasks faster and improve productivity.
+ CLI tools also make project management, deployment, and automation easier compared to only clicking buttons.

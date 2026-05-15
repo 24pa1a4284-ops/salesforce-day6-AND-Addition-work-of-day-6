@@ -1,0 +1,4 @@
+  3) SEARCH REFLECTION
+  A)Fast and accurate search is important in enterprise systems because 
+organizations store large amounts of data. Good search functionality helps users
+ quickly find required information, save time, and improve productivity.

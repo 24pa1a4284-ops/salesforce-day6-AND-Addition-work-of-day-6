@@ -1,0 +1,13 @@
+  1) WHAT IS SOQL
+  A)## What is SOQL?
+
+  SOQL (Salesforce Object Query Language) is used to retrieve data from Salesforce objects.
+
+  It helps users search, filter, and fetch records from the Salesforce database.
+
+  Example:
+  - Find all students in a course
+  - Find accounts created today
+  - Find students with low attendance
+
+   SOQL is similar to SQL but works specifically for Salesforce data.

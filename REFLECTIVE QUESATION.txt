@@ -1,0 +1,28 @@
+
+REFLECTIVE QUESATION
+
+ 1. Why do systems need triggers?
+
+Systems need triggers to automatically perform actions when data changes happen. 
+Triggers help automate repetitive tasks and improve efficiency.
+
+ 2. Difference between polling and event-driven systems?
+
+Polling systems continuously check for changes repeatedly, while event-driven systems
+ react automatically only when an event occurs.
+
+ 3. Why are database queries important?
+
+Database queries help retrieve required information quickly from large amounts of stored data.
+
+4. When should Flows be preferred over Triggers?
+
+Flows should be preferred for simple automation because they are easier to build and maintain without coding.
+
+5. What problems happen if automation logic becomes too complex?
+
+Complex automation can create errors, slow system performance, and make maintenance difficult.
+
+6. Why should developers think carefully before automating actions?
+
+Developers should think carefully because unnecessary automation may create confusion, duplicate actions, and system issues.

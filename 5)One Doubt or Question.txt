@@ -1,0 +1,4 @@
+5)One Doubt or Question
+
+How do enterprise systems handle very large amounts
+ of events and automation without reducing system performance?

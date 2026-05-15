@@ -1,0 +1,14 @@
+       
+
+  7) REFLECTION
+  A)Enterprise systems need event-driven behavior because businesses
+ require automatic reactions when data changes occur.
+
+  For example, when a student registers for a course, the system should
+  automatically send confirmation messages, update seat counts, and notify faculty members.
+   Doing these tasks manually would waste time and create errors.
+
+  Event-driven systems improve automation, speed, accuracy, and user experience. 
+  They help organizations respond immediately to important business events.
+
+  Triggers and automation also reduce repetitive work and make enterprise systems more intelligent and efficient.
